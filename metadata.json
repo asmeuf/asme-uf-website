@@ -1,0 +1,6 @@
+{
+  "name": "ASME UF Website",
+  "description": "The official website for the American Society of Mechanical Engineers student chapter at the University of Florida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
